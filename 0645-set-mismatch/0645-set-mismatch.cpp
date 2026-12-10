@@ -1,24 +1,23 @@
 class Solution {
 public:
-    vector<int> findErrorNums(vector<int>& nums) {
-        int n=nums.size();
-        int dup=-1, miss=-1;
-        sort(nums.begin(),nums.end());
-        for(int i=1;i<n;i++){
-            if(nums[i]==nums[i-1]){
-                dup=nums[i];
-                break;
+    vector<int> findErrorNums(vector<int>& arr) {
+        int n = arr.size();
+        vector<int> ans;
+
+        sort(arr.begin(), arr.end());
+
+        for(int i = 0; i < n; i++) {
+            if(i > 0 && arr[i] == arr[i-1]) {
+                ans.push_back(arr[i]);
             }
         }
-        for(int i=1;i<=n;i++){
-            int count=0;
-            for(int j=0;j<n;j++){
-                if(nums[j]==i)
-                count++;
+
+        for(int i = 1; i <= n; i++) {
+            if(find(arr.begin(), arr.end(), i) == arr.end()) {
+                ans.push_back(i);
             }
-            if(count==0)
-            miss=i;
         }
-        return {dup,miss};
+
+        return ans;
     }
 };
