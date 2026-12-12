@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/ravinabeniwal/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/ravinabeniwal/leetcode/tree/master/0645-set-mismatch) |
 | [0735-asteroid-collision](https://github.com/ravinabeniwal/leetcode/tree/master/0735-asteroid-collision) |
+| [0740-delete-and-earn](https://github.com/ravinabeniwal/leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/ravinabeniwal/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ravinabeniwal/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/ravinabeniwal/leetcode/tree/master/0875-koko-eating-bananas) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/ravinabeniwal/leetcode/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/ravinabeniwal/leetcode/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/ravinabeniwal/leetcode/tree/master/0645-set-mismatch) |
+| [0740-delete-and-earn](https://github.com/ravinabeniwal/leetcode/tree/master/0740-delete-and-earn) |
 | [0888-fair-candy-swap](https://github.com/ravinabeniwal/leetcode/tree/master/0888-fair-candy-swap) |
 | [1122-relative-sort-array](https://github.com/ravinabeniwal/leetcode/tree/master/1122-relative-sort-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/ravinabeniwal/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -327,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/ravinabeniwal/leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/ravinabeniwal/leetcode/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/ravinabeniwal/leetcode/tree/master/0509-fibonacci-number) |
+| [0740-delete-and-earn](https://github.com/ravinabeniwal/leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/ravinabeniwal/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/ravinabeniwal/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Greedy
