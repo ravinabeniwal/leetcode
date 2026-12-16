@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/ravinabeniwal/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0274-h-index](https://github.com/ravinabeniwal/leetcode/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/ravinabeniwal/leetcode/tree/master/0275-h-index-ii) |
+| [0322-coin-change](https://github.com/ravinabeniwal/leetcode/tree/master/0322-coin-change) |
 | [0414-third-maximum-number](https://github.com/ravinabeniwal/leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/ravinabeniwal/leetcode/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/ravinabeniwal/leetcode/tree/master/0496-next-greater-element-i) |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ravinabeniwal/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/ravinabeniwal/leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/ravinabeniwal/leetcode/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/ravinabeniwal/leetcode/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/ravinabeniwal/leetcode/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/ravinabeniwal/leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/ravinabeniwal/leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/ravinabeniwal/leetcode/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/ravinabeniwal/leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/ravinabeniwal/leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0322-coin-change](https://github.com/ravinabeniwal/leetcode/tree/master/0322-coin-change) |
 ## Memoization
 |  |
 | ------- |
@@ -506,4 +509,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/ravinabeniwal/leetcode/tree/master/0139-word-break) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ravinabeniwal/leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/ravinabeniwal/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
