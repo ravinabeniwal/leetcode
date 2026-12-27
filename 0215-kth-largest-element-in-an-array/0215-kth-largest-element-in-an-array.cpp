@@ -1,11 +1,18 @@
 class Solution {
 public:
     int findKthLargest(vector<int>& nums, int k) {
-        int n=nums.size();
-        sort(nums.begin(),nums.end(),greater<int>());
-        for(int i=0;i<n;i++){
-        if(i==k-1) return nums[i];
+       int n=nums.size();
+     priority_queue<int , vector<int> , greater<int>>q;
+     for(int i=0;i<k;i++){
+        q.push(nums[i]);
+     }
+     for(int i=k;i<n;i++){
+        if(nums[i]>q.top())
+        {
+            q.pop();
+            q.push(nums[i]);
         }
-        return -1;
+     }
+     return q.top();
     }
 };
